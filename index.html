@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Data Mahasiswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Ssitem Data Mahasiswa</h1>
+        <p>Praktikum AJAX untuk Data Dinamis</p>
+        <button onclick="ambilData()">Tampilkan Data Mahasiswa</button>
+        <br><br>
+        <input type="text" id="cari" placeholder="Cari nama mahasiswa..." onkeyup="cariMahasiswa()">
+        <select id="jurusan" onchange="cariMahasiswa()">
+            <option value="">Semua Jurusan</option>
+            <option value="Teknik Informatika">Teknik Informatika</option>
+            <option value="Sistem Informatika">Sistem Informatika</option>
+        </select>
+        <p id="status"></p>
+        <table>
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>NIM</th>
+                    <th>Nama</th>
+                    <th>Jurusan</th>
+                    <th>Semester</th>
+                </tr>
+            </thead>
+            <tbody id="tabelMahasiswa"></tbody>
+        </table>
+    </div>
+</body>
+
+<script src="script.js"></script>
+
+</html>
